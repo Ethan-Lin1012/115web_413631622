@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>待辦清單</title>
+  <link rel="icon" href="data:,">
+  <style>
+    body { font-family: sans-serif; font-size: 28px; margin: 48px; }
+    input, button { font-size: 28px; }
+    .error { color: #c00; font-size: 20px; min-height: 1.4em; }
+  </style>
+</head>
+<body>
+  <h1>待辦清單</h1>
+  <ul id="task-list"></ul>
+  <form id="task-form">
+    <input id="task-input" name="title" placeholder="新的待辦">
+    <button type="submit">新增</button>
+  </form>
+  <p id="error-msg" class="error" role="alert"></p>
+  <script src="/app.js"></script>
+</body>
+</html>
